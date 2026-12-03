@@ -10,6 +10,3 @@ export const firebaseConfig = {
   appId: "1:196354720169:web:558e0a2352ac106b5884b8",
   measurementId: "G-P4DNHEELCD"
 };
-
-// Region the Catalistics AI Cloud Function is deployed to (must match REGION in functions/index.js).
-export const functionsRegion = 'europe-west2';
